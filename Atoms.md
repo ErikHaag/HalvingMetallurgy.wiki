@@ -21,4 +21,4 @@ Symbol: Blacksmith hammer
 Metallicity: 2.5
 
 Created by multiple glyphs, the easiest is via the Glyph of Halves to promote Tin.
-Vulcan is the only metal that can form triplex bonds, the 
+Vulcan is the only metal that interacts with the Glyph of Triplex Bonding, it may form triplex bonds with either Fire or other Vulcan atoms.
