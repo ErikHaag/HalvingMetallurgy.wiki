@@ -25,14 +25,14 @@ Vulcan is the only metal that interacts with the Glyph of Triplex Bonding, it ma
 
 ## Nickel
 Color: Light Gray  
-Symbol: 2 circles vertically arranged with a line connecting them.
+Symbol: 2 circles vertically arranged with a line connecting them.  
 Metallicity: 3.5
 
 Created by multiple glyphs, the easiest is via the Glyph of Halves to promote Iron.
 
 ## Zinc
-Color: Lime-Gray
-Symbol: Triangle with arrow extending along the left side
+Color: Lime-Gray  
+Symbol: Triangle with arrow extending along the left side  
 Metallicity: 4.5
 
 Created by multiple glyphs, the easiest is via the Glyph of Halves to promote Copper.
@@ -47,7 +47,7 @@ Sednum interacts with the Glyph of Quake, allowing bonds to be broken remotely.
 
 ## Osmium
 Color: Purple  
-Symbol: Cube, corner-on
+Symbol: Cube, corner-on  
 Metallicity: 6.5
 
 Created by multiple glyphs, the easiest is via the Glyph of Halves to promote Gold.
@@ -60,7 +60,7 @@ Symbol: Ceres' symbol, mirrored horizontally, with a tilted crossbar and barbed 
 Created by giving Quicksilver to the Glyph of Shearing, or Quicklime and Quicksilver to the Glyph of Osmosis.
 
 ## Quicklime
-Color: Off-white
+Color: Off-white  
 Symbol: Downwards facing semicircle with a vertical line from the bottom, with a tilted crossbar through it.
 
 Created by the Glyph of Osmosis with Soria's wheel.
