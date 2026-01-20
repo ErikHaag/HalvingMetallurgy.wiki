@@ -6,7 +6,7 @@ Color: Red
 Symbol: Tetrahedron, face-on  
 Metallicity: 0.5  
 
-Created by the Glyph of Osmosis with Lead as the extracted metal. Beryl exhibits a strange property not shared by most metals; giving the Glyph of Projection Beryl yields [Wolfram](https://github.com/ErikHaag/HalvingMetallurgy/wiki/Atoms#wolfram), but giving it to Purification yields Lead instead.
+Created by the Glyph of Osmosis with Lead as the extracted metal. Beryl exhibits a strange property not shared by most metals; giving the Glyph of Projection Beryl yields Wolfram, but giving it to Purification yields Lead instead.
 
 ## Wolfram
 Color: Blue-gray  
