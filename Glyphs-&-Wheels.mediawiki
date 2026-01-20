@@ -1,0 +1,47 @@
+These glyphs preserve a quantity called "Metallicity", which is the amount of quicksilver required to project lead up to the target metal, plus 1.
+
+== Glyphs ==
+=== Glyph of Halves ===
+Area: 3<br />
+Chiral: No<br />
+I/O: 1 Hole, 2 Bowls<br />
+Compatible wheels: Ravari's, Soria's<br />
+
+[[https://raw.githubusercontent.com/ErikHaag/HalvingMetallurgy/refs/heads/master/Content/textures/parts/erikhaag/HalvingMetallurgy/icons/halves_icon.png||The icon\ of\ the\ glyph\ of\ halves]]
+
+The Glyph of Halves consumes an atom of Quicksilver to half-promote 2 metal atoms, the metals need not match, they simply must be able to half-promote.
+
+{| class="wikitable" style="margin:auto"
+|+ Transmutations
+|-
+! Position !! Input !! Result
+|-
+| rowspan="12" | Quicksilver Hole
+| Quicksilver || ''Consumed''
+|-
+| Quicksilver (Soria's Wheel) || Quicklime
+|-
+| Tin (Ravari's Wheel) || Lead
+|-
+| Vulcan (Ravari's Wheel) || Wolfram
+|-
+| Iron (Ravari's Wheel) || Tin
+|-
+| Nickel (Ravari's Wheel) || Vulcan
+|-
+| Copper (Ravari's Wheel) || Iron
+|-
+| Zinc (Ravari's Wheel) || Nickel
+|-
+| Silver (Ravari's Wheel) || Copper
+|-
+| Sednum (Ravari's Wheel) || Zinc
+|-
+| Gold (Ravari's Wheel) || Silver
+|-
+| Osmium (Ravari's Wheel) || Sednum
+| rowspan="12" | Metal Bowl
+| Beryl || Lead
+| Lead || Wolfram
+| Lead || Wolfram
+|}
