@@ -40,8 +40,57 @@ The Glyph of Halves consumes an atom of Quicksilver to half-promote 2 metal atom
 | Gold (Ravari's Wheel) || Silver
 |-
 | Osmium (Ravari's Wheel) || Sednum
-| rowspan="12" | Metal Bowl
+|-
+| rowspan="26" | Metal Bowl
 | Beryl || Lead
+|-
 | Lead || Wolfram
-| Lead || Wolfram
+|-
+| Wolfram || Tin
+|-
+| Tin || Vulcan
+|-
+| Vulcan || Iron
+|-
+| Iron || Nickel
+|-
+| Nickel || Copper
+|-
+| Copper || Zinc
+|-
+| Zinc || Silver
+|-
+| Silver || Sednum
+|-
+| Sednum || Gold
+|-
+| Gold || Osmium
+|-
+| Quickcopper (Soria's Wheel) || Quicksilver
+|-
+| Quicklime (Soria's Wheel) || Quickcopper
+|-
+| Beryl (Ravari's Wheel) || Lead
+|-
+| Lead (Ravari's Wheel) || Wolfram
+|-
+| Wolfram (Ravari's Wheel) || Tin
+|-
+| Tin (Ravari's Wheel) || Vulcan
+|-
+| Vulcan (Ravari's Wheel) || Iron
+|-
+| Iron (Ravari's Wheel) || Nickel
+|-
+| Nickel (Ravari's Wheel) || Copper
+|-
+| Copper (Ravari's Wheel) || Zinc
+|-
+| Zinc (Ravari's Wheel) || Silver
+|-
+| Silver (Ravari's Wheel) || Sednum
+|-
+| Sednum (Ravari's Wheel) || Gold
+|-
+| Gold (Ravari's Wheel) || Osmium
 |}
