@@ -24,14 +24,14 @@ Created by multiple glyphs, the easiest is via the Glyph of Halves to promote Ti
 Vulcan is the only metal that interacts with the Glyph of Triplex Bonding, it may form triplex bonds with either Fire or other Vulcan atoms, the bond is preserved even if you change the bonded atoms.
 
 ## Nickel
-Color: Light Gray  
+Color: Pale yellow with lime streaks  
 Symbol: 2 circles vertically arranged with a line connecting them.  
 Metallicity: 3.5
 
 Created by multiple glyphs, the easiest is via the Glyph of Halves to promote Iron.
 
 ## Zinc
-Color: Lime-Gray  
+Color: Navy  
 Symbol: Triangle with arrow extending along the left side  
 Metallicity: 4.5
 
@@ -60,7 +60,7 @@ Symbol: Ceres' symbol, mirrored horizontally, with a tilted crossbar and barbed 
 Created by giving Quicksilver to the Glyph of Shearing, or Quicklime and Quicksilver to the Glyph of Osmosis.
 
 ## Quicklime
-Color: Off-white  
+Color: Off-white, grainy  
 Symbol: cursive-esque "cl"
 
 Created by the Glyph of Osmosis with Soria's wheel.
