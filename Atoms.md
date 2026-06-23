@@ -61,6 +61,6 @@ Created by giving Quicksilver to the Glyph of Shearing, or Quicklime and Quicksi
 
 ## Quicklime
 Color: Off-white  
-Symbol: Downwards facing semicircle with a vertical line from the bottom, with a tilted crossbar through it.
+Symbol: cursive-esque "cl"
 
 Created by the Glyph of Osmosis with Soria's wheel.
